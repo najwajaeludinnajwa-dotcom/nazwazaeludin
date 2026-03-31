@@ -1,7 +1,7 @@
 <?php
 defined('BASEPATH') OR exit('No direct script access allowed');
 
-class Kategori extends CI_Controller {
+class kategori extends CI_Controller {
 
     public function __construct()
     {
@@ -21,7 +21,11 @@ public function index()
 
 public function tambah()
 {
+  $this->load->view('templates/header');
+    $this->load->view('templates/topbar');
+    $this->load->view('templates/sidebar'); 
     $this->load->view('kategori/tambah');
+    $this->load->view('templates/footer');
 }
 
 //=====================================

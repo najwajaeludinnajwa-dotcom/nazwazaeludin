@@ -1,7 +1,7 @@
 <?php
 defined('BASEPATH') OR exit("NO direct script access allowed");
 
-calss kategori_model extends CI_model {
+class kategori_model extends CI_model {
 
 private $table = 'kategori';
 
